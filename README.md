@@ -8,11 +8,11 @@ Built as a React frontend project, Saturnino combines practical task management 
 
 ## Live Demo
 
-[Open Saturnino](https://saturnino-app.vercel.app)
+[Open Saturnino](https://saturnino.app)
 
 Explore the application in your browser or install it from your browser menu when supported. No sign-in, API keys or configuration are required.
 
-New here? Follow the bilingual [User Guide](https://saturnino-app.vercel.app/guide) for a visual quick start, installation instructions and backup guidance.
+New here? Follow the bilingual [User Guide](https://saturnino.app/guide) for a visual quick start, installation instructions and backup guidance.
 
 ## Preview
 
@@ -40,6 +40,14 @@ Real application screenshots using fictional project data.
 - **Backup and offline use:** export JSON backups or CSV, restore a validated workspace and use the cached application after a completed online visit.
 
 Projects and tasks belong to the current browser profile and origin. There is no cloud synchronization; changing devices or clearing browser data can make records unavailable. Keep JSON backups, especially before moving your workspace or clearing storage.
+
+## Moving from the previous address
+
+The official address is now [saturnino.app](https://saturnino.app). The [previous address](https://saturnino-app.vercel.app) remains available so existing users can access their local projects and tasks. It does not redirect to the new domain.
+
+Browser storage belongs to each origin. At the previous address, open **Settings → Data management → Download JSON backup**. Keep the file, open the official address, then use **Restore JSON backup** and review the replacement preview. Back up any existing destination data first: restoring replaces its projects and tasks. Verify counts, names, favorites, planning fields and order, then reload to confirm persistence.
+
+The two addresses also have separate browser preferences, offline caches and PWA installations. After verifying the recovered data, install from the official address and wait for **Ready for offline use.** Keep the old installation and browser data until recovery is confirmed, and retain the JSON backup. [Read the backup guide](https://saturnino.app/guide/backup).
 
 ## Motivation & Future Vision
 

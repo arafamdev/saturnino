@@ -501,6 +501,22 @@
           "warning": "<action>Substituir espaço</action> substitui todos os projetos e tarefas locais. Os registos ausentes da cópia selecionada são removidos. Exporta o espaço atual antes de continuar."
         },
         {
+          "id": "official-domain",
+          "title": "Mudar para o endereço oficial em segurança",
+          "paragraphs": [
+            "O endereço oficial é https://saturnino.app. O endereço anterior, https://saturnino-app.vercel.app, continua disponível para aceder aos dados existentes. São origens distintas do navegador: projetos, tarefas, preferências, caches offline e instalações PWA não são transferidos automaticamente."
+          ],
+          "steps": [
+            "No endereço anterior, abre <path><label>Definições</label> → <label>Gestão de dados</label></path> e seleciona <action>Descarregar backup JSON</action>. Guarda o ficheiro descarregado.",
+            "Abre https://saturnino.app noutro separador. Guarda um backup de qualquer espaço existente no destino antes de restaurar.",
+            "No endereço oficial, seleciona <action>Restaurar backup JSON</action> em <path><label>Definições</label> → <label>Gestão de dados</label></path>. Escolhe o ficheiro, revê as contagens e confirma <action>Substituir espaço</action> apenas quando estiveres preparado.",
+            "Verifica contagens de projetos e tarefas, nomes, favoritos, campos de planeamento e ordem. Recarrega o novo endereço e confirma novamente os dados recuperados.",
+            "Depois de confirmares os dados, instala a aplicação pelo endereço oficial seguindo o capítulo Instalação. Aguarda <label>Pronto para utilização offline.</label> em <path><label>Definições</label> → <label>Espaço de trabalho local</label></path> antes de usar offline."
+          ],
+          "bullets": [],
+          "warning": "Restaurar substitui projetos e tarefas no destino. Mantém o endereço anterior, a instalação e os dados do navegador até confirmares a recuperação, e guarda o backup JSON."
+        },
+        {
           "id": "included",
           "title": "O que contêm JSON e CSV",
           "paragraphs": [

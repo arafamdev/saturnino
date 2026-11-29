@@ -45,5 +45,19 @@
   },
   "accessibility": {
     "opensInNewTab": "Abre num novo separador"
+  },
+  "migration": {
+    "title": "O Saturnino tem um novo endereço oficial",
+    "description": "O endereço oficial é agora saturnino.app. Os teus projetos e tarefas continuam guardados neste endereço anterior. Nada é transferido automaticamente e podes continuar a trabalhar aqui.",
+    "summary": "Mover o espaço de trabalho em segurança",
+    "steps": {
+      "export": "Neste endereço anterior, abre <settings>{{settings}}</settings> → <label>{{data}}</label> e seleciona <label>{{export}}</label>. Encontra e guarda o ficheiro JSON descarregado.",
+      "open": "Abre <official>saturnino.app num novo separador</official>. O novo endereço tem o seu próprio espaço de trabalho, preferências do navegador e instalação da aplicação.",
+      "restore": "Em saturnino.app, abre <label>{{settings}}</label> → <label>{{data}}</label> → <label>{{restore}}</label> e escolhe o ficheiro. Guarda primeiro um backup dos dados existentes no destino: <label>{{replace}}</label> substitui todos os projetos e tarefas nesse endereço. Revê a pré-visualização antes de confirmar.",
+      "verify": "Confirma contagens de projetos e tarefas, nomes, favoritos, estados, prioridades, datas e ordem. Recarrega o novo endereço e confirma que os dados recuperados continuam presentes.",
+      "install": "Depois de confirmares os dados, instala novamente o Saturnino a partir de saturnino.app seguindo as <installation>instruções de instalação</installation>. Aguarda a preparação da cache antes de depender da utilização offline."
+    },
+    "keepOld": "Mantém o endereço anterior e a respetiva instalação até confirmares os dados recuperados. Guarda também o backup JSON. Não limpes os dados antigos do navegador.",
+    "guide": "Ler o guia de backup e restauro"
   }
 }
