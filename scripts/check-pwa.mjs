@@ -5,6 +5,7 @@ const root = new URL('../dist/', import.meta.url)
 const manifest = JSON.parse(
   await readFile(new URL('manifest.webmanifest', root), 'utf8'),
 )
+assert.equal(manifest.id, '/app', 'Keep the existing relative PWA identity')
 assert.equal(manifest.start_url, '/app')
 assert.equal(manifest.scope, '/')
 assert.equal(manifest.display, 'standalone')

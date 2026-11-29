@@ -501,6 +501,22 @@
           "warning": "<action>Replace workspace</action> replaces all local projects and tasks. Records absent from the selected backup are removed. Export the current workspace before continuing."
         },
         {
+          "id": "official-domain",
+          "title": "Move to the official address safely",
+          "paragraphs": [
+            "The official address is https://saturnino.app. The previous address, https://saturnino-app.vercel.app, stays available for access to existing data. The two addresses are separate browser origins: projects, tasks, preferences, offline caches and PWA installations do not transfer automatically."
+          ],
+          "steps": [
+            "At the previous address, open <path><label>Settings</label> → <label>Data management</label></path> and select <action>Download JSON backup</action>. Keep the downloaded file.",
+            "Open https://saturnino.app in another tab. Back up any existing destination workspace before restoring.",
+            "At the official address, select <action>Restore JSON backup</action> in <path><label>Settings</label> → <label>Data management</label></path>. Choose the file, review the counts and confirm <action>Replace workspace</action> only when ready.",
+            "Verify project and task counts, names, favorites, planning fields and order. Reload the new address and check the recovered data again.",
+            "After checking your data, install the app from the official address using the Installation chapter. Wait for <label>Ready for offline use.</label> in <path><label>Settings</label> → <label>Local Workspace</label></path> before using it offline."
+          ],
+          "bullets": [],
+          "warning": "Restoring replaces projects and tasks at the destination. Keep the old address, installation and browser data until you have verified recovery, and retain the JSON backup."
+        },
+        {
           "id": "included",
           "title": "What JSON and CSV contain",
           "paragraphs": [

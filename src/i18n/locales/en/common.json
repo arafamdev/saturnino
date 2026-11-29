@@ -45,5 +45,19 @@
   },
   "accessibility": {
     "opensInNewTab": "Opens in a new tab"
+  },
+  "migration": {
+    "title": "Saturnino has a new official address",
+    "description": "Our official address is now saturnino.app. Your existing projects and tasks are still stored at this old address. Nothing is transferred automatically, and you can keep working here.",
+    "summary": "Move your workspace safely",
+    "steps": {
+      "export": "At this old address, open <settings>{{settings}}</settings> → <label>{{data}}</label> and select <label>{{export}}</label>. Find and keep the downloaded JSON file.",
+      "open": "Open <official>saturnino.app in a new tab</official>. The new address has its own workspace, browser preferences and app installation.",
+      "restore": "At saturnino.app, open <label>{{settings}}</label> → <label>{{data}}</label> → <label>{{restore}}</label> and choose your file. Back up any existing destination data first: <label>{{replace}}</label> replaces all projects and tasks there. Review the preview before confirming.",
+      "verify": "Check project and task counts, names, favorites, statuses, priorities, dates and order. Reload the new address and confirm your recovered data is still there.",
+      "install": "After checking your data, install Saturnino again from saturnino.app using the <installation>installation instructions</installation>. Wait for its offline cache to be ready before relying on offline use."
+    },
+    "keepOld": "Keep the old address and its installation until you have verified your recovered data. Keep your JSON backup too. Do not clear the old browser data.",
+    "guide": "Read the backup and restore guide"
   }
 }
